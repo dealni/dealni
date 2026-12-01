@@ -1,25 +1,12 @@
 # Diogo Vieira
 
-**Desenvolvedor PHP · Bots para Telegram · Aplicações web e mobile**
+Desenvolvo bots para Telegram em PHP e aplicações web e mobile em TypeScript.
 
-PHP, PostgreSQL e Redis estão no centro dos meus bots para Telegram.
-Também trabalho com TypeScript, React Native e Node.js em aplicações web e mobile.
+## Projetos
 
-[Portfólio](https://diogovieira.com.br) · [Contato](mailto:diogovieiradealni@gmail.com)
+- [Minutobooks](https://diogovieira.com.br/minutobooks) — Resumos de livros de não ficção para ler ou ouvir em cerca de 13 minutos.
+- [UpCanaisBot](https://diogovieira.com.br/upcanais) — Bot que organiza a divulgação entre canais e grupos do Telegram.
+- [CenterSMS](https://diogovieira.com.br/centersms) — Aplicativo para receber códigos por SMS em números temporários.
+- [ArpoFlow](https://diogovieira.com.br/arpoflow) — Plataforma para criar e editar sites e aplicativos com um assistente de IA.
 
-## Trabalhos selecionados
-
-| Sistema | O que faz | Conheça por dentro |
-| --- | --- | --- |
-| **Minutobooks** | Insights de livros de não ficção para ler ou ouvir em cerca de 13 minutos. | [Aplicativo, áudio e assinaturas](cases/minutobooks.md) |
-| **UpCanaisBot** | Diretório de canais e grupos do Telegram com divulgação cruzada. | [Regras de participação e processamento](cases/upcanais.md) |
-| **DealniBot** | Assistente de IA para grupos do Telegram, com texto, imagem e áudio. | [Memória, limites de uso e integrações](cases/dealnibot.md) |
-
-## Tecnologias
-
-- **Backend:** PHP, Node.js, PostgreSQL, Redis e integrações de APIs.
-- **Web e mobile:** TypeScript, React, Next.js, React Native e Expo.
-- **Operação e qualidade:** Linux, Nginx, Git, testes automatizados e análise estática.
-
-Os estudos de caso apresentam funcionalidades e decisões técnicas dos sistemas.
-O código das aplicações permanece privado.
+[Portfólio](https://diogovieira.com.br) · [Contato por e-mail](mailto:diogovieiradealni@gmail.com)
