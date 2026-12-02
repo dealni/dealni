@@ -3,7 +3,7 @@
 Assistente de IA que participa de grupos do Telegram, responde perguntas,
 transcreve áudios e descreve imagens.
 
-[Apresentação no portfólio](https://diogovieira.com.br/dealnibot) · [Telegram](https://t.me/DealniBot)
+[Telegram](https://t.me/DealniBot)
 
 ## A experiência
 
