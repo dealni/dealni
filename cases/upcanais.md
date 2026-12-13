@@ -1,15 +1,14 @@
 # UpCanaisBot
 
-Diretório de canais e grupos do Telegram com divulgação cruzada,
-regras de participação e moderação de anúncios.
+Diretório de canais e grupos do Telegram com divulgação cruzada gratuita.
 
 [Apresentação no portfólio](https://diogovieira.com.br/upcanais) · [Telegram](https://t.me/UpCanaisBot)
 
 ## A experiência
 
-O bot reúne descoberta de canais, cadastro e participação na divulgação.
-Os canais são organizados por faixa de inscritos; a participação pode render
-pontos usados em anúncios sujeitos a moderação.
+O bot permite descobrir comunidades por categoria e cadastrar canais e grupos.
+Na divulgação diária, os canais recebem indicações de outros canais da mesma
+faixa de inscritos. Os grupos participam sem divisão por tamanho.
 
 ## Decisões técnicas
 
@@ -18,7 +17,7 @@ pontos usados em anúncios sujeitos a moderação.
 | Aplicar regras de participação | Verificação de posse e permissões, critérios de inscritos e fluxo de aprovação. |
 | Organizar a divulgação | Faixas de inscritos e tratamento próprio para categorias com regras específicas. |
 | Recuperar processamento interrompido | Registro do update em PostgreSQL antes da confirmação do webhook, com retomada por rotina agendada. |
-| Moderar anúncios | Integração de IA pelo OpenRouter antes do envio. |
+| Classificar novos cadastros | O Jev usa a API do OpenRouter para classificar canais e grupos pendentes. |
 
 **Stack:** PHP, PostgreSQL, Redis, Monolog, Nginx e PHP-FPM.
 

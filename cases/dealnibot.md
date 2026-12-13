@@ -1,15 +1,15 @@
 # DealniBot
 
-Assistente de IA que participa de grupos do Telegram, responde perguntas,
-transcreve áudios e descreve imagens.
+**Estudo de caso histórico.** O DealniBot foi desativado.
 
-[Telegram](https://t.me/DealniBot)
+O assistente de IA respondia a perguntas, transcrevia áudios e descrevia
+imagens em grupos do Telegram.
 
 ## A experiência
 
-A conversa acontece no próprio grupo. O bot reconhece menções e respostas
-às suas mensagens, mantém contexto curto e aplica uma cota diária compartilhada.
-Texto, imagem e áudio passam por integrações de IA no servidor.
+A conversa acontecia no próprio grupo. O bot reconhecia menções e respostas
+às suas mensagens, mantinha contexto curto e aplicava uma cota diária compartilhada.
+O servidor processava texto, imagem e áudio com serviços de IA.
 
 <img src="../assets/dealnibot.webp" width="320" alt="DealniBot respondendo a uma pergunta sobre PHP em um grupo no Telegram">
 
@@ -26,7 +26,7 @@ Texto, imagem e áudio passam por integrações de IA no servidor.
 
 **Stack:** PHP, PostgreSQL, Redis, Monolog, OpenRouter, Nginx e PHP-FPM.
 
-Análise estática, testes automatizados e testes de mutação apoiam a manutenção.
+Análise estática, testes automatizados e testes de mutação apoiavam a manutenção.
 O processamento com retomada não implica garantia de execução única dos efeitos externos.
 
 [Voltar ao perfil](../README.md)
