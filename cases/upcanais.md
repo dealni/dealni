@@ -6,23 +6,28 @@ Diretório de canais e grupos do Telegram com divulgação cruzada gratuita.
 
 ## A experiência
 
-O bot permite descobrir comunidades por categoria e cadastrar canais e grupos.
-Na divulgação diária, os canais recebem indicações de outros canais da mesma
-faixa de inscritos. Os grupos participam sem divisão por tamanho.
+Quem procura uma comunidade pode explorar o diretório por categoria.
+O dono de um canal ou grupo pode cadastrá-lo para a divulgação diária.
+Nos grupos com fórum, ele escolhe o tópico que recebe a lista.
+
+A divulgação exige pelo menos 1.000 inscritos ou membros. Os canais recebem
+indicações da mesma faixa de inscritos. Os grupos entram numa lista única
+por rodada. Cada lista precisa de pelo menos duas comunidades elegíveis.
 
 ## Decisões técnicas
 
 | Necessidade | Abordagem |
 | --- | --- |
-| Aplicar regras de participação | Verificação de posse e permissões, critérios de inscritos e fluxo de aprovação. |
-| Organizar a divulgação | Faixas de inscritos e tratamento próprio para categorias com regras específicas. |
-| Recuperar processamento interrompido | Registro do update em PostgreSQL antes da confirmação do webhook, com retomada por rotina agendada. |
-| Classificar novos cadastros | O Jev usa a API do OpenRouter para classificar canais e grupos pendentes. |
+| Verificar a participação | O bot confere a titularidade, as permissões e o número de inscritos. |
+| Classificar novos cadastros | O classificador Jev usa o OpenRouter e pode aprovar a comunidade ou encaminhá-la para revisão. |
+| Organizar as rodadas | As categorias temáticas participam juntas. Adultos, apostas e vendas têm rodadas próprias. |
+| Retomar o processamento após falhas | O bot grava cada atualização no PostgreSQL antes de confirmar o recebimento ao Telegram. Uma rotina agendada retoma as pendências. |
 
 **Stack:** PHP, PostgreSQL, Redis, Monolog, Nginx e PHP-FPM.
 
-O código usa análise estática, testes automatizados e testes de mutação.
-O registro de updates permite retomar o processamento; efeitos externos
-dependem do tratamento de cada operação.
+O registro no banco permite retomar uma tarefa. Para evitar envios repetidos,
+cada operação precisa tratar as próprias falhas.
+
+Uso testes automatizados e análise estática com PHPStan.
 
 [Voltar ao perfil](../README.md)

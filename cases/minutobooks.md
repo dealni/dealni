@@ -1,20 +1,22 @@
 # Minutobooks
 
-Insights de livros de não ficção para ler ou ouvir em cerca de 13 minutos,
-com aplicativo para iOS, Android e web.
+Resumos de livros de não ficção para ler ou ouvir em cerca de 13 minutos
+no iOS, no Android e na web.
 
 [Apresentação no portfólio](https://diogovieira.com.br/minutobooks) · [Site](https://minutobooks.com.br)
 
 ## A experiência
 
-Com uma conta ativa, o leitor acessa gratuitamente todo o catálogo publicado,
-em texto ou áudio conforme o formato disponível. O Livro do Dia e a estante
-semanal destacam títulos na página inicial.
-Um painel administrativo apoia a produção dos conteúdos com IA.
+Com uma conta ativa, o leitor acessa gratuitamente todo o catálogo publicado.
+Cada livro pode ter texto, áudio ou os dois formatos. A página inicial destaca
+o Livro do Dia e a estante da semana. Na biblioteca, o leitor encontra os
+favoritos e retoma uma narração de onde parou.
+
+No painel administrativo, a equipe usa IA para gerar resumos, capas e narrações.
 
 <img src="../assets/minutobooks.webp" width="320" alt="Player de áudio do Minutobooks, com capa, progresso e controles de reprodução">
 
-*Captura da interface utilizada no portfólio. Representa o visual no momento do registro.*
+*O player na versão do app registrada para o portfólio.*
 
 ## Decisões técnicas
 
@@ -22,13 +24,12 @@ Um painel administrativo apoia a produção dos conteúdos com IA.
 | --- | --- |
 | Atender celular e navegador | React Native com Expo e react-native-web, com módulos próprios para diferenças entre plataformas. |
 | Conciliar assinaturas anteriores | O backend usa o RevenueCat para validar compras feitas nas lojas. |
-| Controlar o acesso ao áudio | URLs assinadas para narração e prévia pública limitada. |
+| Permitir uma prévia do áudio | Qualquer pessoa pode ouvir até 60 segundos. O app usa uma URL assinada para reproduzir a narração completa. |
 | Organizar catálogo e conteúdo | API Express, Prisma e PostgreSQL, com Redis para estado temporário. |
 
 **Stack:** TypeScript, React Native, Expo, Node.js, Express, Prisma,
 PostgreSQL e Redis.
 
-O repositório possui testes automatizados e portões locais de qualidade.
-Esta apresentação não publica código, credenciais ou dados de usuários.
+Uso o Maestro para testar o primeiro acesso ao app no simulador de iOS.
 
 [Voltar ao perfil](../README.md)
